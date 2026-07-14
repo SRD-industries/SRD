@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRD Industries | Next-Gen Aerospace & Advanced Engineering</title>
+    <meta name="description" content="SRD Industries designs, manufactures, and integrates advanced aerospace technology, cybernetic AI systems, and high-performance fusion engineering.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@500;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-srd">SRD</span>
+                <span class="logo-ind">INDUSTRIES</span>
+            </div>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+            <div class="loader-text">INITIALIZING QUANTUM SYSTEMS... <span id="load-percentage">0%</span></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor-dot" id="custom-cursor-dot"></div>
+    <div class="custom-cursor-outline" id="custom-cursor-outline"></div>
+
+    <!-- 3D Canvas Background -->
+    <div class="canvas-container">
+        <canvas id="three-canvas"></canvas>
+    </div>
+
+    <!-- Background Grid Texture -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+
+    <!-- Glassmorphic Header / Navigation -->
+    <header class="header" id="header">
+        <a href="#" class="logo">
+            <span class="logo-accent">SRD</span> INDUSTRIES
+        </a>
+        <nav class="nav-links">
+            <a href="#hero" class="nav-item active">Core</a>
+            <a href="#about" class="nav-item">Capabilities</a>
+            <a href="#projects" class="nav-item">Projects</a>
+            <a href="#laboratory" class="nav-item">Laboratory</a>
+            <a href="#contact" class="nav-item btn-inquire">Inquire</a>
+        </nav>
+        <button class="mobile-nav-toggle" aria-label="Toggle Navigation">
+            <i class="fa-solid fa-bars-staggered"></i>
+        </button>
+    </header>
+
+    <!-- Main Content Sections (layered on top of canvas) -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="section hero-section">
+            <div class="container hero-container">
+                <div class="hero-text-content">
+                    <div class="badge fade-in-up">SYSTEMS ONLINE</div>
+                    <h1 class="fade-in-up delay-1">
+                        ENGINEERING THE <br>
+                        <span class="text-glow-blue">NEXT FRONTIER</span>
+                    </h1>
+                    <p class="fade-in-up delay-2">
+                        Pioneering aerospace propulsion, cognitive cybernetic architectures, and deep-space telemetry systems for interstellar operations.
+                    </p>
+                    <div class="hero-actions fade-in-up delay-3">
+                        <a href="#laboratory" class="btn btn-primary glow-effect">
+                            <span>Launch Simulator</span>
+                            <i class="fa-solid fa-microscope"></i>
+                        </a>
+                        <a href="#about" class="btn btn-secondary">
+                            <span>Explore Domains</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-scroll-indicator">
+                    <span class="mouse-icon">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="scroll-text">SCROLL TO ORBIT</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capabilities / About Section -->
+        <section id="about" class="section about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">01 / CAPABILITIES</span>
+                    <h2 class="title-glow">MULTIVERSE DIVISION CORE</h2>
+                </div>
+                
+                <div class="capabilities-grid">
+                    <!-- Card 1 -->
+                    <div class="capability-card" data-tilt>
+                        <div class="card-glow-overlay"></div>
+                        <div class="card-header">
+                            <div class="card-icon"><i class="fa-solid fa-jet-fighter-up"></i></div>
+                            <span class="card-num">01.A</span>
+                        </div>
+                        <h3>Aerospace Dynamics</h3>
+                        <p>Constructing high-efficiency propulsion drives, ion thrusters, and hyper-velocity structural frames designed for extreme environments.</p>
+                        <ul class="card-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Mach 12+ Thermal Shielding</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Xenon Ion Thruster Arrays</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Composite Aero-graphene</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="capability-card" data-tilt>
+                        <div class="card-glow-overlay"></div>
+                        <div class="card-header">
+                            <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                            <span class="card-num">01.B</span>
+                        </div>
+                        <h3>Cybernetic Systems</h3>
+                        <p>Deploying neuromorphic control nodes and neural networking fabrics capable of real-time autonomous diagnostics and fleet optimization.</p>
+                        <ul class="card-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Neuromorphic Core Processing</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Edge AI Fleet Syncing</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Bio-mechanical Interface</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="capability-card" data-tilt>
+                        <div class="card-glow-overlay"></div>
+                        <div class="card-header">
+                            <div class="card-icon"><i class="fa-solid fa-atom"></i></div>
+                            <span class="card-num">01.C</span>
+                        </div>
+                        <h3>Quantum Power</h3>
+                        <p>Designing decentralized fusion power reactors and micro-grid energy systems, securing stable energy supply lines across installations.</p>
+                        <ul class="card-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Cold Fusion Regulators</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Solid-state Energy Storage</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Magnetohydrodynamics</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Showcase / Interactive 3D Model Switcher -->
+        <section id="projects" class="section projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">02 / PROJECT SHIELD</span>
+                    <h2 class="title-glow">TACTICAL TECHNOLOGY</h2>
+                </div>
+
+                <div class="project-showcase-container">
+                    <div class="project-tabs">
+                        <button class="tab-btn active" data-model="core">
+                            <span class="tab-num">01</span>
+                            <span class="tab-name">Quantum Core</span>
+                        </button>
+                        <button class="tab-btn" data-model="propulsion">
+                            <span class="tab-num">02</span>
+                            <span class="tab-name">Thruster Array</span>
+                        </button>
+                        <button class="tab-btn" data-model="shield">
+                            <span class="tab-num">03</span>
+                            <span class="tab-name">Vector Shield</span>
+                        </button>
+                    </div>
+
+                    <div class="project-details">
+                        <div class="project-detail-panel active" id="detail-core">
+                            <h3>QUANTUM REACTION CORE</h3>
+                            <p class="project-desc">A magnetic confinement power source utilizing helium-3 fusion catalyst. Capable of generating continuous energy output of 2.4 Terawatts under optimal load.</p>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <span class="spec-label">Efficiency</span>
+                                    <span class="spec-value">99.86%</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Cooling Array</span>
+                                    <span class="spec-value">Superfluid Helium</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Output Level</span>
+                                    <span class="spec-value">High Priority</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-detail-panel" id="detail-propulsion">
+                            <h3>PROPULSION ION ENGINE</h3>
+                            <p class="project-desc">Hyper-efficiency thruster block for deep space navigation. Features electromagnetic grid steering and high-frequency pulsed plasma stabilization.</p>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <span class="spec-label">Thrust Force</span>
+                                    <span class="spec-value">450 kN</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Fuel Source</span>
+                                    <span class="spec-value">Xenon Gas</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Operating Life</span>
+                                    <span class="spec-value">80,000 Hours</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="project-detail-panel" id="detail-shield">
+                            <h3>VECTOR PLASMA SHIELD</h3>
+                            <p class="project-desc">Deployable energy boundary containing high-density magnetic fields. Deflects cosmic radiation and high-velocity micrometeroid impacts.</p>
+                            <div class="spec-grid">
+                                <div class="spec-item">
+                                    <span class="spec-label">Deflection Cap</span>
+                                    <span class="spec-value">12.5 GJ</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Field Frequency</span>
+                                    <span class="spec-value">4.2 GHz</span>
+                                </div>
+                                <div class="spec-item">
+                                    <span class="spec-label">Charge Time</span>
+                                    <span class="spec-value">1.8 Seconds</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Laboratory (Interactive 3D Controls) -->
+        <section id="laboratory" class="section lab-section">
+            <div class="container lab-container">
+                <div class="lab-controls-panel">
+                    <div class="panel-header">
+                        <span class="panel-badge"><i class="fa-solid fa-flask"></i> SYSTEM LAB</span>
+                        <h3>SIMULATOR CONTROLS</h3>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label class="control-label">Visualization Mode</label>
+                        <div class="toggle-buttons">
+                            <button class="toggle-btn active" id="btn-wireframe"><i class="fa-solid fa-border-none"></i> Wireframe</button>
+                            <button class="toggle-btn" id="btn-solid"><i class="fa-solid fa-cube"></i> Solid</button>
+                        </div>
+                    </div>
+
+                    <div class="control-group">
+                        <div class="slider-header">
+                            <label class="control-label">Core Rotation Speed</label>
+                            <span class="slider-val" id="val-speed">1.0x</span>
+                        </div>
+                        <input type="range" class="control-slider" id="slider-speed" min="0" max="4" step="0.1" value="1">
+                    </div>
+
+                    <div class="control-group">
+                        <div class="slider-header">
+                            <label class="control-label">Particle Cloud Density</label>
+                            <span class="slider-val" id="val-particles">2000</span>
+                        </div>
+                        <input type="range" class="control-slider" id="slider-particles" min="500" max="5000" step="500" value="2000">
+                    </div>
+
+                    <div class="control-group">
+                        <label class="control-label">Chamber Fuel Energy (Color Shift)</label>
+                        <div class="color-options">
+                            <button class="color-dot active" data-color="#0066ff" style="background: #0066ff;" title="Hyper Blue"></button>
+                            <button class="color-dot" data-color="#00ffcc" style="background: #00ffcc;" title="Plasma Cyan"></button>
+                            <button class="color-dot" data-color="#ff0077" style="background: #ff0077;" title="Laser Magenta"></button>
+                            <button class="color-dot" data-color="#ffaa00" style="background: #ffaa00;" title="Thermal Amber"></button>
+                        </div>
+                    </div>
+
+                    <div class="control-actions">
+                        <button class="btn btn-primary glow-effect btn-full" id="btn-explode">
+                            <i class="fa-solid fa-burst"></i>
+                            <span>Trigger Explosion Matrix</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lab-viewport-meta">
+                    <div class="meta-tag"><span class="pulse-dot"></span> SIMULATOR RUNNING</div>
+                    <div class="meta-coords">ROT: <span id="meta-rot-x">0.0</span>, <span id="meta-rot-y">0.0</span></div>
+                    <div class="meta-instructions">Left Click + Drag to rotate. Right Click + Drag to pan. Scroll to zoom.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <span class="subtitle">03 / INQUIRE</span>
+                    <h2>ESTABLISH A LINK</h2>
+                    <p>Connect with our technical division. Secure communication channels are verified and encrypted end-to-end.</p>
+                    
+                    <div class="contact-details-list">
+                        <div class="contact-item">
+                            <i class="fa-solid fa-map-pin"></i>
+                            <div>
+                                <h4>Installation Site</h4>
+                                <p>Sector 7-B, High-Tech Industrial Zone, Earth-Orbit Terminal</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <div>
+                                <h4>Security Protocol</h4>
+                                <p>TLS 1.3 / SRD-Quantum Handshake</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="glass-form" id="contact-form" onsubmit="event.preventDefault(); alert('Transmission Received. Secure connection established.');">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" required placeholder=" " autocomplete="off">
+                                <label for="name">Operator Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" required placeholder=" " autocomplete="off">
+                                <label for="email">Security E-Mail</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" required placeholder=" " autocomplete="off">
+                            <label for="subject">Frequency Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" required placeholder=" "></textarea>
+                            <label for="message">Encrypted Transmission</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary glow-effect btn-full">
+                            <span>Transmit Signal</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <span class="logo-accent">SRD</span> INDUSTRIES
+                <p>&copy; 2026 SRD Industries Corp. All telemetry protected under aerospace security treaty.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#hero">Core</a>
+                <a href="#about">Capabilities</a>
+                <a href="#projects">Projects</a>
+                <a href="#laboratory">Laboratory</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- Three.js OrbitControls -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- GSAP Core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <!-- GSAP ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom Scripts -->
+    <script src="three-scene.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
